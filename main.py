@@ -22,7 +22,7 @@ historico = {}
 # Comando /start
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-    "https://www.likiro.com/annajullia/p/pack-da-anna"
+    "https://www.likiro.com/annajullia/p/pack-da-anna-2"
     )
 
 # Respostas da IA
