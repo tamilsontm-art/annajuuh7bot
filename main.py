@@ -22,8 +22,7 @@ historico = {}
 # Comando /start
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-        "Olá! 👋 Sou sua assistente de inteligência artificial. "
-        "Pode conversar comigo sobre qualquer assunto!"
+    "Oiê, tudo bem??? 😊"
     )
 
 # Respostas da IA
